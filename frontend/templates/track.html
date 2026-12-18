@@ -1,0 +1,1 @@
+{% extends 'base.html' %}{% block body %}<article class="narrow"><h1>Track complaint</h1><form method="post"><input type="hidden" name="csrf" value="{{session.csrf}}"><label>Complaint reference<input name="id" required></label><button>Check status</button></form>{% if result %}<h2>{{result}}</h2>{% endif %}</article>{% endblock %}
